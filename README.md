@@ -77,6 +77,8 @@ O projeto possui:
 * Pipeline CI/CD
 * Arquitetura MVC
 
+https://github.com/Brenofxz/Gerenciador-de-Biblioteca-QA
+
 ---
 
 ## ⚽ Placar Pro
@@ -90,6 +92,7 @@ Plataforma de análise esportiva baseada em **IA e APIs**, desenvolvida para ger
 
 O projeto combina desenvolvimento, consumo de APIs, tratamento de dados e Inteligência Artificial para transformar informações esportivas em análises mais úteis.
 
+https://github.com/PlacarPro
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
